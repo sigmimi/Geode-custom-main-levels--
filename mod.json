@@ -1,0 +1,15 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "sigmimi.main-levels-plus",
+	"name": "Main Levels Plus",
+	"version": "v1.0.1",
+	"developer": "sigmimi",
+	"description": "Add any user or editor level to the main levels list, with your own name, stars and difficulty.",
+	"tags": ["customization", "interface", "utility"]
+}
