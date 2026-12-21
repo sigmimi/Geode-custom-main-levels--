@@ -1,0 +1,29 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "sigmimi.main-levels-plus",
+	"name": "Main Levels Plus",
+	"version": "v2.0.0",
+	"developer": "sigmimi",
+	"description": "Add any online or editor level to the main levels list, with your own name, stars and difficulty.",
+	"tags": ["customization", "interface", "utility"],
+	"settings": {
+		"insert-before-last-page": {
+			"type": "bool",
+			"name": "Insert before the last page",
+			"description": "Puts your added levels before the final page of the main levels screen. Turn this off to put them after it.",
+			"default": true
+		},
+		"show-loaded-toast": {
+			"type": "bool",
+			"name": "Show startup message",
+			"description": "Shows a short message on the main menu when the mod has loaded.",
+			"default": true
+		}
+	}
+}
